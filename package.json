@@ -1,0 +1,8 @@
+{
+  "name": "frame-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright-core": "^1.57.0" }
+}
